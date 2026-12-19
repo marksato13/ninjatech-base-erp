@@ -23,7 +23,7 @@ Monolito modular con DDD (Evans) + arquitectura hexagonal (Cockburn). Cada area 
 
 | | |
 |---|---|
-| **Stack** | NestJS o FastAPI por dominios. Colas para reportes pesados y emision de documentos. |
+| **Stack** | FastAPI por dominios (núcleo de Ninja Tech, decisión T-11 del 19 dic 2026). Colas para reportes pesados y emision de documentos. |
 | **Base de datos** | PostgreSQL relacional estricta, con transacciones ACID y control de concurrencia. |
 
 Detalle completo del tipo F:
